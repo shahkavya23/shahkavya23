@@ -1,7 +1,7 @@
 <img width="100%" src="./assets/route.svg" alt="Kavya Shah • Full-stack developer • React, FastAPI and Java">
 
 <p align="center">
-  <a href="https://shahkavya23.github.io/Personal-porfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-135451?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+  <a href="https://kavya-shah-portfolio.shahkavya2307.chatgpt.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-135451?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/kavya-shah-5336b036b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155D94?style=for-the-badge"></a>
   <a href="https://safarnamma.vercel.app/"><img alt="Try SafarNamma" src="https://img.shields.io/badge/Try_SafarNamma-AD481E?style=for-the-badge&amp;logo=maplibre&amp;logoColor=white"></a>
 </p>

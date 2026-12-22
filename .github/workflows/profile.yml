@@ -1,0 +1,31 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml', 'refresh.py']
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+jobs:
+  refresh:
+    if: github.repository == 'shahkavya23/shahkavya23'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 refresh.py
+      - name: Save changed profile files
+        run: |
+          git add README.md assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub activity and pull requests'
+          git push

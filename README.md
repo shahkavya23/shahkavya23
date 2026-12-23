@@ -12,9 +12,11 @@ I’m building **[SafarNamma](https://github.com/shahkavya23/SafarNamma)** for p
 
 ## Open source contributions
 
+First outside contributor to **[Tack](https://github.com/prajjwalyd/tack)**; all three contributions shipped in [v0.4.1](https://github.com/prajjwalyd/tack/releases/tag/v0.4.1).
+
 | Merged PR | What changed |
 | :--- | :--- |
-| [Tack #44](https://github.com/prajjwalyd/tack/pull/44) | Added an opt-in setting to pin copied text, links and images. |
+| [Tack #44](https://github.com/prajjwalyd/tack/pull/44) | Added opt-in pinning for copied pictures, excluding copied spreadsheet cells. |
 | [Tack #27](https://github.com/prajjwalyd/tack/pull/27) | Kept global shortcuts from taking over common Ctrl combinations. |
 | [Tack #12](https://github.com/prajjwalyd/tack/pull/12) | Added a clear button that counts items and lets you undo. |
 | [Pact OS #817](https://github.com/TheVicky1/Pact_OS/pull/817) | Built a calculator to estimate how menu choices affect decision time. |

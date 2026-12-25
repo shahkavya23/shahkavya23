@@ -26,11 +26,11 @@ First outside contributor to **[Tack](https://github.com/prajjwalyd/tack)**; all
 
 <!-- recent -->
 
+- **Open** · [prajjwalyd/tack#54](https://github.com/prajjwalyd/tack/pull/54) · Show an update button on the board when a new version is available
 - **Merged** · [prajjwalyd/tack#44](https://github.com/prajjwalyd/tack/pull/44) · Add an option to automatically pin copied text and images
 - **Merged** · [shahkavya23/SafarNamma#21](https://github.com/shahkavya23/SafarNamma/pull/21) · Fix Explore navbar highlight alignment and green glow
 - **Merged** · [prajjwalyd/tack#27](https://github.com/prajjwalyd/tack/pull/27) · Prevent Ctrl-only shortcuts from being assigned as global Tack shortcuts
 - **Merged** · [prajjwalyd/tack#12](https://github.com/prajjwalyd/tack/pull/12) · Add counted corner clear action with Undo
-- **Merged** · [shahkavya23/Track---03-Hospitals-#10](https://github.com/shahkavya23/Track---03-Hospitals-/pull/10) · Make application Render-ready
 
 <!-- endrecent -->
 

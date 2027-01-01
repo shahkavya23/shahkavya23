@@ -26,7 +26,7 @@ First outside contributor to **[Tack](https://github.com/prajjwalyd/tack)**; all
 
 <!-- recent -->
 
-- **Open** · [CherryPick-Student-Projects/SafarNamma#26](https://github.com/CherryPick-Student-Projects/SafarNamma/pull/26) · docs: Add CherryPick winter challenge guide and contribution templates
+- **Merged** · [CherryPick-Student-Projects/SafarNamma#26](https://github.com/CherryPick-Student-Projects/SafarNamma/pull/26) · docs: Add CherryPick winter challenge guide and contribution templates
 - **Merged** · [prajjwalyd/tack#54](https://github.com/prajjwalyd/tack/pull/54) · Show an update button on the board when a new version is available
 - **Merged** · [prajjwalyd/tack#44](https://github.com/prajjwalyd/tack/pull/44) · Add an option to automatically pin copied text and images
 - **Merged** · [shahkavya23/SafarNamma#21](https://github.com/shahkavya23/SafarNamma/pull/21) · Fix Explore navbar highlight alignment and green glow
